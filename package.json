@@ -1,0 +1,14 @@
+{
+  "name": "omniroute-cards",
+  "version": "1.0.0",
+  "description": "App web multiplayer in tempo reale per partite di carte (Bestia Personalizzata e Texas Hold'em)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
